@@ -1,9 +1,9 @@
 ---
-name: juicey-reaction-edit
-description: Edit JuiceyFitness "Fire or Flop" reaction reels (another creator's recipe video cut back and forth with Nojus reacting and taste-testing). Use to build a fresh reaction video from the original video plus Nojus's reaction recording, or to make 4-5 different trial reel versions of a reaction video that's already been made.
+name: juicey-reactions-edit
+description: Juicy Reactions Edit. Use when Nojus says "edit this with Juicy Reactions Edit" (or juicey reactions edit). Edits JuiceyFitness "Fire or Flop" reaction reels (another creator's recipe video cut back and forth with Nojus reacting and taste-testing). Use to build a fresh reaction video from the original video plus Nojus's reaction recording, or to make 4-5 different trial reel versions of a reaction video that's already been made.
 ---
 
-# JuiceyFitness reaction video editor
+# Juicy Reactions Edit (draft, refine after first real test)
 
 Nojus (@juiceyfitness, online fat loss coach) posts a series called **FIRE 🔥 OR FLOP 🗑️**.
 He takes another creator's high protein recipe video, makes the recipe himself, and reacts.
