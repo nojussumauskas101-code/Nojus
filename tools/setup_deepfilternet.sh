@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-step install of DeepFilterNet (audio cleaner) in a fresh cloud environment.
-# Usage: bash tools/setup_deepfilternet.sh
+# Usage: bash /mnt/project-files/content-team/tools/setup_deepfilternet.sh
 # Result: /opt/dfn/bin/deepFilter  plus the clean_audio.sh helper below.
 set -euo pipefail
 VENV=/opt/dfn

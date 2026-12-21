@@ -16,12 +16,16 @@ Brand rules live in "JF Master Brain - Read This First" (Google Drive > Juiceyfi
 
 ## Starting an editing task
 
-Cloud computers forget installed tools between tasks, so set them up first every time:
+Cloud computers forget installed tools between tasks, so set them up first every time (all 3 tools, one step):
 
-    bash tools/setup_deepfilternet.sh
+    bash tools/setup_all.sh
 
-Then, for example, clean the background noise out of a video:
+The 3 tools:
 
-    bash tools/clean_audio.sh input.mp4
+- **DeepFilterNet** – cleans background noise out of the audio: `bash tools/clean_audio.sh input.mp4`
+- **video-use** – cuts, paces and joins clips from a cut list
+- **HyperFrames** – animated text hooks and motion graphics
+
+How to use each: [tools/README.md](tools/README.md).
 
 New tools get their own setup script in `tools/` and a line in `tools/README.md`.

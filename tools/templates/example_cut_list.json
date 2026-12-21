@@ -1,0 +1,6 @@
+{"sources": {"A": "../clean_a.mp4", "B": "../clean_b.mp4"},
+ "ranges": [
+  {"source": "A", "start": 0.0, "end": 2.85, "beat": "HOOK"},
+  {"source": "A", "start": 3.60, "end": 5.65, "beat": "POINT", "reason": "um cut out"},
+  {"source": "B", "start": 0.0, "end": 4.40, "beat": "CTA"}
+ ]}
