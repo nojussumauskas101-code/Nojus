@@ -43,7 +43,24 @@ Never overwrite or delete anything in 01 or 07. Write only to 02, 03, 04.
   Tell Nojus if you install it.
 If a tool is missing, say which one and how to install it. Don't guess.
 
-## The style (from his posted reels and the example he gave)
+## Rule number 1: every reaction goes right after the line it answers
+
+This matters more than anything else. Nojus reacts to specific things the other creator says or does.
+His clip must come straight after that exact moment, never before it and never somewhere random.
+Example: original says "and this has 90 grams of protein", then cut to Nojus: "90 grams of protein? Really?"
+
+How to match them:
+1. Transcribe both videos with word timings.
+2. For each Nojus clip (or each chunk of `reaction.mp4` between pauses), find the line in the original it answers:
+   - Same words or numbers repeated ("90 grams", "cheese", "blend chicken") are the strongest match.
+   - Otherwise match by what's on screen at that step (him adding the same ingredient, doing the same step).
+   - Nojus usually films in the same order as the original, so matches should go forward in time.
+3. Cut the original right after that line ends (or after the action finishes), then play his reaction.
+   Never cut the original mid-word.
+4. Write the matches in `02 Working Files\<episode>\match_list.txt`: original time + line -> Nojus time + line.
+   If a reaction has no clear match, put it in the "unsure" list at the bottom and ask Nojus, don't guess.
+
+## The style (copy the example he gave as close as possible)
 - Vertical 1080x1920, 25 or 30 fps. Length 30-50 sec.
 - **Open on the original creator's hook** (first 1.5-2 sec of their video, the "what happens if you..." line).
 - **First cut to Nojus at about 2 sec** with a short, punchy reaction (one or two words: "PARDON?", "NO WAY",
@@ -55,6 +72,8 @@ If a tool is missing, say which one and how to install it. Don't guess.
 - **Last 40-50% is Nojus**: the tasting and the verdict (FIRE or FLOP, score out of 10). Fewer cuts here,
   but trim every pause, um and retake so it never drags.
 - Keep the original creator's own burned-in captions as they are. Don't cover them.
+- Text hook: same place as the example, centred, middle of the frame (around 40-55% down), not at the top.
+  On the original's part the hook is usually their own caption; if a text hook is added, it goes in that same spot.
 - **Captions on Nojus only**: one word at a time (two max for short words), UPPERCASE, heavy bold font
   (Montserrat ExtraBold/Black or similar), white with a thin black outline or soft shadow,
   centred, at about 55-60% down the frame (chest height, clear of his face and the food).
@@ -69,16 +88,17 @@ If a tool is missing, say which one and how to install it. Don't guess.
 1. Find `original.mp4` and `reaction.mp4`. Check length, size, fps with ffprobe.
 2. Clean Nojus's audio with DeepFilterNet. Leave the original's audio alone.
 3. Transcribe both (word timings). Save to `02 Working Files\<episode>\`.
-4. Pick the beats:
+4. Make the match list (Rule number 1). Every Nojus clip gets placed after the line it answers.
+5. Pick the beats:
    - original: hook line, each ingredient/step, result + macros line.
    - Nojus: first reaction, comments while copying, tasting, verdict, score.
    Cut ums, retakes, long pauses, and dead air before he speaks.
-5. Write the cut list (video-use format), alternating sources as in the style above. Scale both to 1080x1920
+6. Write the cut list (video-use format), alternating sources as in the style above. Scale both to 1080x1920
    (crop to fill, never black bars).
-6. Render, then make captions for Nojus's parts only from the word timings, and burn them in.
-7. Optional: 2-3 sec text hook card from HyperFrames only if Nojus asks (his posts open on the original's hook).
-8. Check (see checklist). Export to `04 Finished - Main Videos\<episode>\<EP>_main.mp4`.
-9. Write the post caption into `<EP>_caption.txt` next to the video, in his format:
+7. Render, then make captions for Nojus's parts only from the word timings, and burn them in.
+8. Optional: 2-3 sec text hook card from HyperFrames only if Nojus asks (his posts open on the original's hook).
+9. Check (see checklist). Export to `04 Finished - Main Videos\<episode>\<EP>_main.mp4`.
+10. Write the post caption into `<EP>_caption.txt` next to the video, in his format:
    `FIRE🔥 OR FLOP🗑️ EPISODE <n>: <RECIPE NAME> <emoji>`, then Ingredients, Macros, Recipe steps,
    an optional comment keyword line ("Comment “CHICKEN” and I'll send you my 10 high protein chicken recipes"),
    and last line `Original creator: @<handle>`. Ask Nojus for the handle and macros if you can't see them.
@@ -117,6 +137,7 @@ Steps:
 
 ## Checklist before saying it's done
 - [ ] 1080x1920, plays start to end, no black frames or black bars, no frozen frames.
+- [ ] Every Nojus reaction comes straight after the exact line or moment it answers (check match_list.txt).
 - [ ] First cut to Nojus by about 2 sec; first 15 sec switches every 1.5-3 sec.
 - [ ] No ums, retakes or dead pauses left in Nojus's parts.
 - [ ] Captions match his words, sit at chest height, never cover his face, the food or the original's captions.
