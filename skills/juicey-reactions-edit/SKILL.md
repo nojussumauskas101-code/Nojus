@@ -1,6 +1,6 @@
 ---
 name: juicey-reactions-edit
-description: Juicy Reactions Edit. Use when Nojus says "edit this with Juicy Reactions Edit" (or juicey reactions edit). Edits JuiceyFitness "Fire or Flop" reaction reels (another creator's recipe video cut back and forth with Nojus reacting and taste-testing). Use to build a fresh reaction video from the original video plus Nojus's reaction recording, or to make 4-5 different trial reel versions of a reaction video that's already been made.
+description: Juicy Reactions Edit. Use when Nojus says "edit this with Juicy Reactions Edit" (or juicey reactions edit). Edits JuiceyFitness "Fire or Flop" reaction reels (another creator's recipe video cut back and forth with Nojus reacting and taste-testing). Use to build a fresh reaction video from the original video plus Nojus's reaction recording, or to make 6 different trial reel versions of a reaction video that's already been made.
 ---
 
 # Juicy Reactions Edit (draft, refine after first real test)
@@ -24,7 +24,7 @@ Base: `%USERPROFILE%\OneDrive\JuiceyFitness Content\`
 - `01 Raw Footage\` inputs. One folder per episode, e.g. `01 Raw Footage\EP15 Cookie Dough Bowl\`
   with `original.mp4` (the other creator's video) and `reaction.mp4` (Nojus). Ask if names differ.
 - `02 Working Files\<episode>\` all temp files, cut lists, transcripts, stills.
-- `03 Finished - Trial Reels\<episode>\` trial versions (`EP15_v1_...mp4` to `EP15_v5_...mp4`).
+- `03 Finished - Trial Reels\<episode>\` trial versions (`EP15_v1_...mp4` to `EP15_v6_...mp4`).
 - `04 Finished - Main Videos\<episode>\` the main reaction reel.
 - `05 Brand Assets\` brand-rules.md, fonts, music.
 - `06 Scripts and Ideas\` hooks and caption ideas.
@@ -87,6 +87,11 @@ How to match them:
 
 1. Find `original.mp4` and `reaction.mp4`. Check length, size, fps with ffprobe.
 2. Clean Nojus's audio with DeepFilterNet. Leave the original's audio alone.
+   His reaction recording is raw and long. Clean it up fully before building anything:
+   cut every dead space, long pause, um/ah, false start, retake (keep only the best take, usually the last),
+   mistakes, and the bits before/after he talks (reaching for the camera, setting up).
+   Keep natural reactions (laughs, "what?!", faces while tasting) even if there are no words.
+   Save the cleaned version as `02 Working Files\<episode>\reaction_clean.mp4` and use that for everything after.
 3. Transcribe both (word timings). Save to `02 Working Files\<episode>\`.
 4. Make the match list (Rule number 1). Every Nojus clip gets placed after the line it answers.
 5. Pick the beats:
@@ -104,7 +109,7 @@ How to match them:
    and last line `Original creator: @<handle>`. Ask Nojus for the handle and macros if you can't see them.
    Use what's in the video; don't invent numbers.
 
-## Mode B: trial reel versions (4-5 versions of one done video)
+## Mode B: trial reel versions (6 versions of one done video)
 
 Input: a finished reaction video (from `07 Archive\` or `04 Finished - Main Videos\`), plus the raw files if they exist
 (raw files give far better versions).
@@ -145,7 +150,7 @@ Steps:
 - [ ] Loudness even (~-14 LUFS), no clipping, no sudden jumps between sources.
 - [ ] Caption file has `Original creator: @handle`.
 - [ ] No kg promises, fake urgency or calorie tracking advice in text or captions.
-- [ ] Trial mode: 4-5 versions, all with different first 3 sec, plan file saved.
+- [ ] Trial mode: 6 versions, all with different first 3 sec, plan file saved.
 - [ ] Tell Nojus the full paths of every file made. Never post or schedule anything.
 
 ## What's worked so far (Metricool, 21 Nov to 21 Dec 2026)
